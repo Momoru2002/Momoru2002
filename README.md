@@ -11,7 +11,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-22C55E?style=flat-square">
+  <img src="https://komarev.com/ghpvc/?username=Momoru2002&label=Profile%20Views&color=3B82F6&style=flat-square">
   <img src="https://img.shields.io/github/followers/Momoru2002?style=flat-square&color=3B82F6">
+  <img src="https://img.shields.io/github/stars/Momoru2002?affiliations=OWNER&style=flat-square&color=3B82F6">
   <img src="https://img.shields.io/badge/Location-Indonesia-3B82F6?style=flat-square">
 </p>
 
@@ -20,6 +22,15 @@
   <a href="https://www.linkedin.com/in/muhammad-almas-albirra-hamid-3812202b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://x.com/Mr_Momoru"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white"></a>
   <a href="https://discord.com/users/monarch7894"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="#-open-to-work">Open to Work</a> ·
+  <a href="#at-a-glance">At a Glance</a> ·
+  <a href="#education--experience">Education</a> ·
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#open-source-contributions">Open Source</a> ·
+  <a href="#achievements">Achievements</a>
 </p>
 
 <br>
@@ -41,6 +52,32 @@ I am actively looking for my first full-time role or internship in AI / Computer
 - End-to-end delivery: I train and evaluate models, then ship the FastAPI backend, Next.js frontend, workers and Docker setup around them.
 - Evidence of real work: working MVPs with published metrics, CI pipelines, and merged open-source contributions (freeCodeCamp, TencentCloud/Octop).
 - Broad systems foundation: Linux, networking, security tooling and IoT, so models actually run inside real systems.
+
+<br>
+
+## At a Glance
+
+<table align="center">
+  <tr>
+    <td align="center"><b>69</b><br><sub>public repositories</sub></td>
+    <td align="center"><b>6</b><br><sub>AI / CV projects</sub></td>
+    <td align="center"><b>2</b><br><sub>OSS projects with merged PRs</sub></td>
+    <td align="center"><b>28k+</b><br><sub>records in largest trained dataset</sub></td>
+    <td align="center"><b>119</b><br><sub>LLMs routed in Stingers</sub></td>
+    <td align="center"><b>🥈</b><br><sub>national-level pitching award</sub></td>
+  </tr>
+</table>
+
+<br>
+
+## Education & Experience
+
+| Period | Role / Program | Where |
+|---|---|---|
+| <!-- EDIT: e.g. 2022 – present --> | **B.Eng. Informatics Engineering** — focus on applied AI, computer vision and systems | Universitas Muhammadiyah Riau |
+| <!-- EDIT: dates --> | **Open-source contributor** — docs, bug fixes and CI work | freeCodeCamp · TencentCloud/Octop · soxoj/maigret |
+| 2026 | **ProtoKarya** — full-stack platform; 🥈 2nd place, Business Poster & Pitching <!-- EDIT: your exact role, e.g. founder / lead developer --> | Liga Talenta Mahasiswa Indonesia — LLDIKTI XVII |
+| <!-- EDIT --> | <!-- EDIT: internship, organization, lab assistant, freelance client work, etc. --> | <!-- EDIT --> |
 
 <br>
 
@@ -144,6 +181,27 @@ DEVELOPING  PyTorch · ONNX · TensorRT · Quantization · Pruning · Distillati
 <br>
 
 ## Featured Projects
+
+**Architecture example — OpenReframe**
+
+```mermaid
+flowchart LR
+    U[Next.js UI<br/>upload + preview] --> N[nginx]
+    N --> A[FastAPI]
+    A -->|enqueue job| R[(Redis)]
+    R --> W[RQ worker]
+    W --> Y[YOLO<br/>subject detection]
+    Y --> C[OpenCV smart-crop<br/>+ ffmpeg reframing]
+    C --> O[(Output storage)]
+    O --> A
+    A --> U
+```
+
+**How I build**
+- Heavy CV work runs in background workers (Redis + RQ), so the API stays responsive.
+- Services ship in Docker, with CI on GitHub Actions and tests with Pytest where it matters.
+- Experiments are compared against baselines and kept reproducible, with metrics published in each README.
+- Security tooling is built for authorized testing and learning only.
 
 **AI / Computer Vision**
 
